@@ -1,0 +1,88 @@
+
+
+
+.header-azul {
+  background-color: #003087;
+}
+
+.mi-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.mi-navbar .nav-link {
+  color: #003087 !important;
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.mi-navbar .nav-link:hover {
+  color: #c8102e !important;
+}
+
+.mi-navbar .dropdown-item:hover {
+  color: #c8102e;
+}
+
+.mi-navbar .dropdown-menu {
+  border-top: 3px solid #c8102e;
+}
+
+.banner-pagina {
+  background-color: #003087;
+  color: white;
+  padding: 50px 0 35px;
+}
+
+.banner-pagina h1 {
+  font-size: 40px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.pie-footer {
+  background-color: rgba(0,0,0,0.25);
+  font-size: 13px;
+  color: #7090c0;
+}
+
+.tarjeta-carrera {
+  position: relative;
+  display: block;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tarjeta-carrera img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.tarjeta-carrera .capa {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,10,40,0.85) 40%, transparent);
+}
+
+.tarjeta-carrera .info {
+  position: absolute;
+  bottom: 0;
+  padding: 14px;
+  color: white;
+}
+
+.tarjeta-carrera .info h5 {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.linea-roja {
+  border-bottom: 4px solid #c8102e;
+  display: inline-block;
+  padding-bottom: 8px;
+  margin-bottom: 25px;
+}

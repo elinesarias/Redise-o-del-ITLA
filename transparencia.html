@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transparencia - ITLA</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body style="font-family: &quot;Barlow&quot;, sans-serif">
+    <div class="header-azul py-3">
+      <div class="container d-flex justify-content-between align-items-center">
+        <a href="index.html">
+          <img
+            src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png"
+            alt="ITLA"
+            height="50"
+          />
+        </a>
+        <form action="buscar.html" method="GET" class="d-flex gap-2">
+          <input
+            type="text"
+            name="q"
+            placeholder="Buscar..."
+            class="form-control form-control-sm bg-transparent border-light text-white"
+            style="width: 200px"
+          />
+          <button type="submit" class="btn btn-outline-light btn-sm">
+            <i class="bi bi-search"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <nav class="mi-navbar navbar navbar-expand-xl bg-white shadow-sm">
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+                >Sobre ITLA</a
+              >
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="quienes-somos.html"
+                    >Quiénes somos</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="historia.html">Historia</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="rectoria.html">Rectoría</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="calidad-en-la-gestion.html"
+                    >Calidad en la gestión</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="oferta-academica.html"
+                >Oferta Académica</a
+              >
+            </li>
+
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+                >Docentes</a
+              >
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="cafe-digital.html"
+                    >Café Digital ITLA</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="gestion-docente.html"
+                    >Gestión Docente</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="transparencia.html">Transparencia</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contactos.html">Contactos</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="banner-pagina">
+      <div class="container">
+        <h1>Transparencia</h1>
+        <small class="opacity-50">
+          <a href="index.html" class="text-white text-decoration-none"
+            >Inicio</a
+          >
+          / Transparencia
+        </small>
+      </div>
+    </div>
+
+    <!-- contenido -->
+    <div class="container py-5">
+      <div class="row g-5">
+        <div class="col-lg-8">
+          <h2 class="fw-bold linea-roja" style="color: #003087">
+            Compromiso con la Transparencia
+          </h2>
+          <p class="text-muted" style="line-height: 1.8">
+            El ITLA reafirma su compromiso con la transparencia institucional y
+            el acceso a la información pública, en cumplimiento con la
+            <strong>Ley No. 200-04</strong> de Libre Acceso a la Información
+            Pública de la República Dominicana.
+          </p>
+
+          <!-- lista de categorias con list-group de bootstrap -->
+          <h4 class="fw-bold mt-4 mb-3" style="color: #003087">
+            Información Disponible
+          </h4>
+          <div class="list-group">
+            <a
+              href="#"
+              class="list-group-item list-group-item-action d-flex align-items-center gap-3"
+            >
+              <i
+                class="bi bi-file-earmark-text fs-4"
+                style="color: #003087"
+              ></i>
+              <div>
+                <h6 class="mb-0 fw-bold">Marco Legal</h6>
+                <small class="text-muted"
+                  >Leyes, decretos y normativas institucionales</small
+                >
+              </div>
+              <i class="bi bi-chevron-right ms-auto text-muted"></i>
+            </a>
+
+            <a
+              href="#"
+              class="list-group-item list-group-item-action d-flex align-items-center gap-3"
+            >
+              <i class="bi bi-cash-coin fs-4" style="color: #003087"></i>
+              <div>
+                <h6 class="mb-0 fw-bold">Presupuesto</h6>
+                <small class="text-muted"
+                  >Asignación y ejecución presupuestaria anual</small
+                >
+              </div>
+              <i class="bi bi-chevron-right ms-auto text-muted"></i>
+            </a>
+
+            <a
+              href="#"
+              class="list-group-item list-group-item-action d-flex align-items-center gap-3"
+            >
+              <i class="bi bi-clipboard-check fs-4" style="color: #003087"></i>
+              <div>
+                <h6 class="mb-0 fw-bold">Contrataciones</h6>
+                <small class="text-muted"
+                  >Compras, licitaciones y contratos vigentes</small
+                >
+              </div>
+              <i class="bi bi-chevron-right ms-auto text-muted"></i>
+            </a>
+
+            <a
+              href="#"
+              class="list-group-item list-group-item-action d-flex align-items-center gap-3"
+            >
+              <i class="bi bi-people fs-4" style="color: #003087"></i>
+              <div>
+                <h6 class="mb-0 fw-bold">Nómina</h6>
+                <small class="text-muted"
+                  >Personal docente y administrativo</small
+                >
+              </div>
+              <i class="bi bi-chevron-right ms-auto text-muted"></i>
+            </a>
+
+            <a
+              href="#"
+              class="list-group-item list-group-item-action d-flex align-items-center gap-3"
+            >
+              <i class="bi bi-bar-chart fs-4" style="color: #003087"></i>
+              <div>
+                <h6 class="mb-0 fw-bold">Estadísticas</h6>
+                <small class="text-muted"
+                  >Matrícula, graduaciones y desempeño</small
+                >
+              </div>
+              <i class="bi bi-chevron-right ms-auto text-muted"></i>
+            </a>
+
+            <a
+              href="#"
+              class="list-group-item list-group-item-action d-flex align-items-center gap-3"
+            >
+              <i class="bi bi-award fs-4" style="color: #003087"></i>
+              <div>
+                <h6 class="mb-0 fw-bold">Plan Estratégico</h6>
+                <small class="text-muted"
+                  >Objetivos y resultados institucionales</small
+                >
+              </div>
+              <i class="bi bi-chevron-right ms-auto text-muted"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- sidebar -->
+        <div class="col-lg-4">
+          <div class="card border-0 shadow-sm mb-3">
+            <div class="card-body" style="border-left: 4px solid #c8102e">
+              <h6 class="fw-bold text-uppercase mb-3" style="color: #003087">
+                Portal de Transparencia
+              </h6>
+              <p class="text-muted" style="font-size: 14px">
+                Para acceder al portal oficial completo del ITLA con toda la
+                documentación pública.
+              </p>
+              <a
+                href="https://transparencia.itla.edu.do/"
+                target="_blank"
+                class="btn btn-sm fw-bold text-white"
+                style="background: #003087"
+              >
+                <i class="bi bi-box-arrow-up-right me-1"></i>Ir al Portal
+              </a>
+            </div>
+          </div>
+
+          <div class="card border-0 shadow-sm mb-3">
+            <div class="card-body" style="border-left: 4px solid #c8102e">
+              <h6 class="fw-bold text-uppercase mb-3" style="color: #003087">
+                Oficina de Acceso (OAI)
+              </h6>
+              <ul class="list-unstyled text-muted" style="font-size: 14px">
+                <li>
+                  <i class="bi bi-envelope me-2 text-danger"></i
+                  ><a
+                    href="mailto:oai@itla.edu.do"
+                    class="text-muted text-decoration-none"
+                    >oai@itla.edu.do</a
+                  >
+                </li>
+                <li class="mt-1">
+                  <i class="bi bi-telephone me-2 text-danger"></i
+                  ><a
+                    href="tel:8097384852"
+                    class="text-muted text-decoration-none"
+                    >(809) 738-4852</a
+                  >
+                </li>
+                <li class="mt-1">
+                  <i class="bi bi-clock me-2 text-danger"></i>Lun – Vie · 8:00am
+                  – 4:00pm
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card border-0 shadow-sm">
+            <div class="card-body" style="border-left: 4px solid #c8102e">
+              <h6 class="fw-bold text-uppercase mb-3" style="color: #003087">
+                Base Legal
+              </h6>
+              <ul class="list-unstyled text-muted" style="font-size: 14px">
+                <li>
+                  <i class="bi bi-file-earmark-law me-2 text-danger"></i>Ley
+                  200-04
+                </li>
+                <li class="mt-1">
+                  <i class="bi bi-file-earmark-law me-2 text-danger"></i>Decreto
+                  130-05
+                </li>
+                <li class="mt-1">
+                  <i class="bi bi-file-earmark-law me-2 text-danger"></i>Ley
+                  1-12
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- footer -->
+    <footer class="pt-5 pb-0" style="background: #003087; color: #b8cfec">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <img
+              src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png"
+              height="45"
+              alt="ITLA"
+              class="mb-3"
+            />
+            <p style="font-size: 13px">
+              Institución pública dominicana de educación técnica y tecnológica
+              de calidad.
+            </p>
+            <div class="d-flex gap-2 mt-3">
+              <a
+                href="https://www.facebook.com/ITLARD/"
+                target="_blank"
+                class="btn btn-sm btn-outline-light rounded-circle"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a
+                href="https://www.youtube.com/@ITLARD"
+                target="_blank"
+                class="btn btn-sm btn-outline-light rounded-circle"
+                ><i class="bi bi-youtube"></i
+              ></a>
+              <a
+                href="https://x.com/ITLARD"
+                target="_blank"
+                class="btn btn-sm btn-outline-light rounded-circle"
+                ><i class="bi bi-twitter-x"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/itlard/"
+                target="_blank"
+                class="btn btn-sm btn-outline-light rounded-circle"
+                ><i class="bi bi-instagram"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <h6 class="text-white fw-bold text-uppercase mb-3">Contáctanos</h6>
+            <ul class="list-unstyled" style="font-size: 13px">
+              <li>
+                <i class="bi bi-telephone me-2"></i
+                ><a
+                  href="tel:8097384852"
+                  class="text-decoration-none"
+                  style="color: #90b8ff"
+                  >(809) 738-4852</a
+                >
+              </li>
+              <li class="mt-1">
+                <i class="bi bi-envelope me-2"></i
+                ><a
+                  href="mailto:info@itla.edu.do"
+                  class="text-decoration-none"
+                  style="color: #90b8ff"
+                  >info@itla.edu.do</a
+                >
+              </li>
+              <li class="mt-1">
+                <i class="bi bi-geo-alt me-2"></i>Autopista Las Américas Km. 27,
+                Boca Chica, R.D.
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h6 class="text-white fw-bold text-uppercase mb-3">Accesos</h6>
+            <ul class="list-unstyled" style="font-size: 13px">
+              <li>
+                <a
+                  href="oferta-academica.html"
+                  class="text-decoration-none"
+                  style="color: #90b8ff"
+                  >Oferta Académica</a
+                >
+              </li>
+              <li class="mt-1">
+                <a
+                  href="admisiones.html"
+                  class="text-decoration-none"
+                  style="color: #90b8ff"
+                  >Admisiones</a
+                >
+              </li>
+              <li class="mt-1">
+                <a
+                  href="becas.html"
+                  class="text-decoration-none"
+                  style="color: #90b8ff"
+                  >Becas</a
+                >
+              </li>
+              <li class="mt-1">
+                <a
+                  href="contactos.html"
+                  class="text-decoration-none"
+                  style="color: #90b8ff"
+                  >Contactos</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="pie-footer mt-4 py-3">
+        <div class="container d-flex justify-content-between flex-wrap gap-2">
+          <span
+            >© 2026 Instituto Tecnológico de Las Américas. Todos los derechos
+            reservados.</span
+          >
+          <span>Hecho en la República Dominicana 🇩🇴</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
